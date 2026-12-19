@@ -1,0 +1,6 @@
+{
+  "name": "SmartSpend",
+  "description": "Track money. Control spending. Achieve goals. Personal finance, budgeting, and True Cost of Ownership planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
